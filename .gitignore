@@ -1,0 +1,24 @@
+# Ignore setup and basics
+0_setup/
+1_python_basics/
+
+# Ignore virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Ignore unwanted files
+bfg-*.jar
+test_openai.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

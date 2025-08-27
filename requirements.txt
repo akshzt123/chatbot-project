@@ -1,0 +1,8 @@
+python-dotenv>=1.0.1
+scikit-learn>=1.4.2
+transformers>=4.42.4
+torch>=2.3.0
+sentencepiece>=0.2.0
+openai>=1.40.0
+requests>=2.32.2
+streamlit>=1.37.0
